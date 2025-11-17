@@ -43,6 +43,16 @@
         .btn{display:inline-block;padding:10px 16px;border-radius:8px;border:none;background:#e6eef0;color:var(--text);cursor:pointer}
         .btn-primary{background:var(--primary);color:white}
         .btn:active{transform:translateY(1px)}
+        /* Botón estilo mockup (azul y más destacado) */
+        .btn-guardar{background:#0d6efd;color:white;padding:8px 18px;border-radius:6px;box-shadow:0 2px 4px rgba(13,110,253,0.18)}
+
+        /* Botones de módulos en dashboard */
+        .module-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;color:white;text-decoration:none}
+        .module-clientes{background:#0ea5a4} /* teal */
+        .module-sorteos{background:#6366f1} /* indigo */
+        .module-usuarios{background:#0d6efd} /* blue */
+        .module-ventas{background:#ef4444} /* red */
+        .module-auth{background:#6b7280} /* gray */
 
         .alert{padding:10px 14px;border-radius:8px;margin-bottom:12px}
         .alert-success{background:#ecfdf5;color:#065f46}
@@ -73,7 +83,11 @@
             </div>
 
             <nav class="main-nav">
-                <a href="/">Inicio</a>
+                <a href="/dashboard">Dashboard</a>
+                <a href="/clientes">Clientes</a>
+                <a href="/sorteos">Sorteos</a>
+                <a href="/ventas">Ventas</a>
+                <a href="/usuarios">Usuarios</a>
                 <a href="/registrarse">Registrarse</a>
                 <a href="/inicio-sesion">Iniciar sesión</a>
             </nav>
